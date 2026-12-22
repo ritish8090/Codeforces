@@ -3,7 +3,7 @@ public class Eugeny_and_Array_302A {
         public static void main(String[] args) {
             Scanner sc = new Scanner(System.in);
 
-            int n = sc.nextInt();
+            int n =sc.nextInt();
             int m = sc.nextInt();
 
             int pos = 0, neg = 0;
